@@ -163,6 +163,17 @@
 				"navigationBarTitleText": "下拉菜单"
 			}
 		}, {
+			"path": "dropdownFilter/dropdownFilter",
+			"style": {
+				"navigationBarTitleText": "下拉菜单-复杂",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "dropdownBox/dropdownBox",
+			"style": {
+				"navigationBarTitleText": "下拉菜单-简易"
+			}
+		}, {
 			"path": "actionSheet/actionSheet",
 			"style": {
 				"navigationBarTitleText": "上拉菜单",
